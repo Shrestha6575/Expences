@@ -11,7 +11,7 @@ void main() {
   // WidgetsFlutterBinding.ensureInitialized();
   // SystemChrome.setPreferredOrientations([
   //   //UI only gets applied once the orientation gets locked in/ui dosent get roated...
-  //   DeviceOrientation.portraitUp,
+  //   DeviceOrientation.portraitUp,,,,
   // ]).then((fn) {
   runApp(MaterialApp(
     darkTheme: ThemeData.dark().copyWith(
