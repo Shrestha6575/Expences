@@ -10,7 +10,7 @@ var kDarkColorScheme =
 void main() {
   // WidgetsFlutterBinding.ensureInitialized();
   // SystemChrome.setPreferredOrientations([
-  //   //UI only gets applied once the orientation gets locked in/ui dosent get roated
+  //   //UI only gets applied once the orientation gets locked in/ui dosent get roated...
   //   DeviceOrientation.portraitUp,
   // ]).then((fn) {
   runApp(MaterialApp(
