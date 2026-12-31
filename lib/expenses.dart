@@ -25,6 +25,11 @@ class _ExpensesState extends State<Expenses> {
         amount: 1200,
         date: DateTime.now(),
         category: Category.travel),
+    Expense(
+        title: 'outing',
+        amount: 2000,
+        date: DateTime.now(),
+        category: Category.travel),
   ];
 
   void _openAddExpenseOverlay() {
